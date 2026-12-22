@@ -1,6 +1,6 @@
 {
   "name": "Field Tagging & GIS Location Portal",
-  "short_name": "FT Portal",
+  "short_name": "WASA SKP",
   "description": "Official GIS & Billing Field Tagging Portal",
   "start_url": "./index.html",
   "display": "standalone",
